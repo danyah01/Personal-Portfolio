@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #e0e0e0;
+    text-align: center;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+header h2 {
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #cccccc;
+}
+
+.profile {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    padding: 30px 20px;
+    background-color: #1e1e1e;
+    border-radius: 10px;
+}
+
+.profile-picture img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #333;
+}
+
+.bio {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #d0d0d0;
+}
+
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #ffffff;
+    margin: 0 10px;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    background-color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #555;
+    color: #fff;
+}
+
+.social-links a[href*="linkedin"] {
+    background-color: #0077B5;
+}
+
+.social-links a[href*="linkedin"]:hover {
+    background-color: #005f8e;
+}
+
+.social-links a[href*="instagram"] {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.social-links a[href*="instagram"]:hover {
+    background: linear-gradient(45deg, #d4811e 0%, #c9542e 25%, #bf1e35 50%, #a91858 75%, #9e1272 100%);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    background-color: rgba(129, 122, 150, 0.2);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #000;
+    text-shadow: none;  
+}
+
+@media (max-width: 768px) {
+    header h1 { font-size: 2.2rem; }
+    header h2 { font-size: 1.2rem; }
+    nav {flex-direction: column; align-items: center;}
+    nav a {width: 80%; text-align: center; }
+    .bio { font-size: 1rem; }
+}
